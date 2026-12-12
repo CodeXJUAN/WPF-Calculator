@@ -1,4 +1,4 @@
-# PAC4_Calculadora
+# WPF Calculator
 
 Este es un proyecto de una calculadora en WPF desarrollada en C# y Xaml. La calculadora permite realizar operaciones básicas como suma, resta, multiplicación y división.
 
