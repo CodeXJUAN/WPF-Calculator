@@ -1,89 +1,89 @@
 # WPF Calculator
 
-Este es un proyecto de una calculadora en WPF desarrollada en C# y Xaml. La calculadora permite realizar operaciones básicas como suma, resta, multiplicación y división.
+This is a WPF calculator project developed using C# and XAML. The calculator allows users to perform basic mathematical operations such as addition, subtraction, multiplication, and division.
 
-## 📋 Licencia
+## 📋 License
 
-Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para obtener más información.
+This project is licensed under the MIT License. See the `LICENSE` file for more information.
 
-Autor de la Licencia: Juan Manuel López Arrieta
+**License Author:** Juan Manuel López Arrieta
 
-## 📝 Índice
+## 📝 Table of Contents
 
-- [Licencia](#-licencia)
-- [Índice](#-índice)
-- [Requisitos](#️-requisitos)
-- [Funcionalidades Básicas](#️-funcionalidades-básicas)
-- [Guia de Instalación](#-guia-de-instalación)
-- [Guia de uso con explicación paso a paso](-#guia-de-uso-con-explicación-paso-a-paso)
-- [Ejemplos de uso y Capturas de Pantalla](-#ejemplos-de-uso-y-capturas-de-pantalla)
-- [Conclusions i reflexions sobre el projecte](-#conclusions-i-reflexions-sobre-el-projecte)
+- [License](#-license)
+- [Table of Contents](#-table-of-contents)
+- [Requirements](#️-requirements)
+- [Basic Features](#️-basic-features)
+- [Installation Guide](#-installation-guide)
+- [User Guide with Step-by-Step Instructions](#-user-guide-with-step-by-step-instructions)
+- [Usage Examples and Screenshots](#-usage-examples-and-screenshots)
+- [Conclusions and Reflections on the Project](#-conclusions-and-reflections-on-the-project)
 
-## 🖥️ Requisitos
+## 🖥️ Requirements
 
 - Visual Studio 2022
-- .NET Framework 8.0
-- Windows 10 o superior
+- .NET 8.0
+- Windows 10 or later
 
-## ⌨️ Funcionalidades Básicas
+## ⌨️ Basic Features
 
-- Números (0-9): Pulse los botones numéricos para introducir números
-- Operadores (+, -, *, /): Pulse para realizar operaciones
-- Igual (=): Muestra el resultado de la operación
-- C: Limpia la calculadora y reinicia la operación
+- **Numbers (0–9):** Click the number buttons to enter values.
+- **Operators (+, -, *, /):** Select an operator to perform the desired calculation.
+- **Equals (=):** Displays the result of the calculation.
+- **Clear (C):** Clears the calculator and resets the current operation.
 
-## 💿 Guia de Instalación
+## 💿 Installation Guide
 
-1. Copiar el link del repositorio.
-2. Abre Visual Studio 2022.
-3. Pulsa el boton que diga "Clonar un repositorio".
-4. En ubicación del repoisitorio, pon el link del repositorio, que copiaste al principio.
-5. Verifica bien la ruta de acceso, y pulsa "Clonar".
-6. Espera a que se descargue el repositorio.
-7. Una vez descargado, ejecuta el proyecto.
+1. Copy the repository URL.
+2. Open Visual Studio 2022.
+3. Click on **"Clone a repository"**.
+4. In the repository location field, paste the URL you copied earlier.
+5. Check that the destination path is correct and click **"Clone"**.
+6. Wait for the repository to finish downloading.
+7. Once the download is complete, open and run the project.
 
-## ✔️ Guia de uso con explicación paso a paso
+## ✔️ User Guide with Step-by-Step Instructions
 
-1. Al iniciar la aplicación, verás la interfaz de la calculadora con botones numéricos y operadores.
+1. When you launch the application, you will see the calculator interface with its numerical buttons and mathematical operators.
 
-2. Para realizar una operación básica:
-   - Introduce el primer número usando los botones numéricos
-   - Selecciona la operación deseada (+, -, *, /)
-   - Introduce el segundo número
-   - Pulsa el botón "=" para ver el resultado
+2. To perform a basic calculation:
+   - Enter the first number using the number buttons.
+   - Select the desired operation (+, -, *, /).
+   - Enter the second number.
+   - Press the "=" button to display the result.
 
-3. Para borrar y empezar una nueva operación:
-   - Pulsa el botón "C" para limpiar la pantalla
-   - La calculadora estará lista para una nueva operación
+3. To clear the calculator and start a new calculation:
+   - Press the "C" button to clear the display.
+   - The calculator will be ready for a new operation.
 
-4. Consideraciones importantes:
-   - La división por cero no está permitida
-   - Los resultados se muestran con decimales cuando es necesario
-   - Puedes encadenar múltiples operaciones
+4. Important considerations:
+   - Division by zero is not allowed.
+   - Results are displayed with decimal places when necessary.
+   - You can chain multiple operations.
 
-## 📷 Ejemplos de uso y Capturas de Pantalla
+## 📷 Usage Examples and Screenshots
 
-Aquí tienes algunos ejemplos de cómo usar la calculadora y capturas de pantalla:
+Here are some examples of how to use the calculator, along with screenshots demonstrating its functionality:
 
-| Operación | Ejemplo | Resultado|
-|-----------|---------|---------|
-| Suma | ![Captura de pantalla de la calculadora](/media/img/suma_calc.png)|![Captura de pantalla de la calculadora](/media/img/result_suma_calc.png)|
-| Resta |![Captura de pantalla de la calculadora](/media/img/resta_calc.png)|![Captura de pantalla de la calculadora](/media/img/result_resta_calc.png)|
-| Multiplicación | ![Captura de pantalla de la calculadora](/media/img/multi_calc.png)|![Captura de pantalla de la calculadora](/media/img/multi_result_calc.png)|
-| División | ![Captura de pantalla de la calculadora](/media/img/div_calc.png)|![Captura de pantalla de la calculadora](/media/img/result_div_calc.png)|
-| Operaciones Encadenadas | ![Captura de pantalla de la calculadora](/media/img/foto_calc.png)|![Captura de pantalla de la calculadora](/media/img/oper_result_calc.png)|
+| Operation | Example | Result |
+|-----------|---------|--------|
+| Addition | ![Screenshot of the calculator](/media/img/suma_calc.png) | ![Screenshot of the calculator](/media/img/result_suma_calc.png) |
+| Subtraction | ![Screenshot of the calculator](/media/img/resta_calc.png) | ![Screenshot of the calculator](/media/img/result_resta_calc.png) |
+| Multiplication | ![Screenshot of the calculator](/media/img/multi_calc.png) | ![Screenshot of the calculator](/media/img/multi_result_calc.png) |
+| Division | ![Screenshot of the calculator](/media/img/div_calc.png) | ![Screenshot of the calculator](/media/img/result_div_calc.png) |
+| Chained Operations | ![Screenshot of the calculator](/media/img/foto_calc.png) | ![Screenshot of the calculator](/media/img/oper_result_calc.png) |
 
-## 🤔 Conclusions i reflexions sobre el projecte
+## 🤔 Conclusions and Reflections on the Project
 
-Esta aplicacion que he hecho la verdad que me ha parecido entre mas facil y mas llevadera de hacer, ya que puedo ir a mi propio ritmo.
+To be honest, I found this application relatively easy and manageable to develop, as I was able to work at my own pace.
 
-La verdad es que no he tenido mucho problema en el desarrollo, ya que la interficie en si era facil de hacer ya que mas o menos es como una tabla.
+I didn't encounter many difficulties during development, since the interface itself was quite straightforward to build — it was essentially similar to creating a table.
 
-El unico problema que he tenido seria como aplicar la logica de las operaciones la verdad, pero lo he sabida solucionar medio rapido.
+The main challenge I faced was implementing the logic behind the mathematical operations. However, I managed to figure it out and solve the problem fairly quickly.
 
-Si tuviera que mejorar algo en este proyecto seria:
+If I were to improve this project in the future, I would consider implementing the following features:
 
-    - Implementar funcionalidades científicas
-    - Añadir soporte para teclado
-    - Mejorar el diseño visual
-    - Implementar historial de operaciones
+- Add scientific calculator functions.
+- Implement keyboard support.
+- Improve the overall visual design.
+- Add a calculation history feature.
